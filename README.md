@@ -1,1 +1,1 @@
-PathFinding 2D
+PathFinding Navmesh 2D
