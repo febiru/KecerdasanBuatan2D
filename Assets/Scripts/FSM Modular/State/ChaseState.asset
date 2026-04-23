@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 824b368dba8a2e740b04f0a92682ad22, type: 3}
+  m_Name: ChaseState
+  m_EditorClassIdentifier: 
+  idleState: {fileID: 11400000, guid: 0b5bc6bed95ce9343a6250f1e43470a4, type: 2}
+  attackState: {fileID: 11400000, guid: eef0437b19b26fa45bdcd3f5f005f7ae, type: 2}
